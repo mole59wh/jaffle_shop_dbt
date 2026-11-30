@@ -1,0 +1,14 @@
+sources:
+  - name: nyc_taxi
+    schema: '{{ env_var("DBT_NYC_TAXI_SRC") }}' # optional; defaults to source `name`
+    description: Raw data from New York City Taxi
+    tables:
+      - name: payment_types
+        description: Payment Types - one record per Payment Type.
+      - name: rate_codes
+        description: Rate Codes - one record per Rate code 
+      - name: taxi_zones
+        description: List of Nwe York City Zones - one record per Zone 
+      - name: vendors
+        description: Vendors - one record per Vendor
+    

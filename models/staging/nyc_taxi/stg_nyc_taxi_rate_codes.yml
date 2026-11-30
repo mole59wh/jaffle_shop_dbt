@@ -1,0 +1,14 @@
+version: 2
+
+models:
+  - name: stg_nyc_taxi__rate_codes
+    description: List of Rate Codes
+    columns:
+      - name: rateCode
+        description: Rate code 
+        data_type: INT64 
+        data_tests:
+          - not_null
+          - unique
+      - name: description
+        description: Description of Rate Code

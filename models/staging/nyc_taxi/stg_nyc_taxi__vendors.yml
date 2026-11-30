@@ -1,0 +1,16 @@
+version: 2
+
+models:
+  - name: stg_nyc_taxi__vendors
+    description: List of Taxi Vendors
+    columns:
+      - name: vendorId
+        description: Location ID
+        data_type: INT64 
+        data_tests:
+          - not_null
+          - unique
+      - name: name
+        description: Name of the Vendor
+      - name: location
+        description: Location of the Vendor

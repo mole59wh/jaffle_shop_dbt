@@ -1,0 +1,19 @@
+version: 2
+
+models:
+  - name: stg_nyc_taxi__taxi_zones
+    description: List of New York City Zones
+    columns:
+      - name: locationId
+        description: Location ID
+        data_type: INT64 
+        data_tests:
+          - not_null
+          - unique
+      - name: borough
+        description: Name of the Borough
+      - name: zone 
+        description: Name of the location Zone 
+      - name: serviceZone 
+      
+  
