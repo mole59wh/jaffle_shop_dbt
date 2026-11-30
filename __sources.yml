@@ -1,6 +1,6 @@
 sources:
-  - name: dbt_mmorris_src
-    #schema: src # optional; defaults to source `name`
+  - name: nyc_taxi
+    schema: src # optional; defaults to source `name`
     description: Raw data from New York City Taxi
     tables:
       - name: payment_types
