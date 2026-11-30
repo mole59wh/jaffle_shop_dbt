@@ -1,7 +1,7 @@
 with source as (
 
     select *
-      from {{ source('nyc_taxi', 'payment_types') }}
+      from {{ source('src', 'payment_types') }}
 ),
 
 renamed as (

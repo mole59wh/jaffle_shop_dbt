@@ -1,5 +1,5 @@
 sources:
-  - name: nyc_taxi
+  - name: src
     schema: src # optional; defaults to source `name`
     description: Raw data from New York City Taxi
     tables:
