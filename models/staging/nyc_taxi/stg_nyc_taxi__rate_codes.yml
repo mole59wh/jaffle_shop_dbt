@@ -12,3 +12,7 @@ models:
           - unique
       - name: description
         description: Description of Rate Code
+        data_type: STING(15)
+        data_tests:
+          - not_null
+        

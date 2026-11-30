@@ -4,17 +4,19 @@ models:
   - name: stg_nyc_taxi__taxi_trips
     description: Daily Taxi Trips
     columns:
-      - name: vendor_Id
+      - name: vendorId
         description:
         data_type: INT64
         data_tests:
           - not_null
       - name: pickupDatetime
-        description:
+        description: Timestamp of Pickup
+        data_type: TIMESTAMP
         data_tests:
           - not_null        
       - name: dropoffDatetime
-        description:
+        description: Timestamp of Dropoff
+        data_type: TIMESTAMP
         data_tests:
           - not_null
       - name: StoreAndForwardFlag
@@ -22,40 +24,53 @@ models:
       - name: rateCode
         description:
       - name: pickupLocationId
-        description:
+        description: Pickup Location ID
+        data_type: INT64 
         data_tests:
           - not_null
       - name: dropoffLocationId
-        description:
+        description: Dropoff Location ID
+        data_type: INT64
         data_tests:
           - not_null
       - name: passengerCount
-        description:
+        description: Number of passengers
+        data_type: INT64
         data_tests:
           - not_null
       - name: tripDistance
-        description:
+        description: Trip Distance (in miles)
+        data_type: NUMERIC(5,2)
         data_tests:
           - not_null
       - name: fareAmount
-        description:
+        description: Ride cost
+        data_type: NUMERIC(5,2)
       - name: extra
-        description:
+        description: Extra charges
+        data_type: NUMERIC(5,2)
       - name: mtaTax
-        description:
+        description: MTA Tax
+        data_type: NUMERIC(5,2)
       - name: tipAmount
-        description:
+        description: Tips
+        data_type: NUMERIC(5,2)
       - name: tollsAmount
         description:
+        data_type: NUMERIC(5,2)
       - name: improvementSurcharge
-        description:
+        description: Improvement Surcharge
+        data_type: NUMERIC(5,2)
       - name: totalAmount
-        description:
+        description: Total Amount
+        data_type: NUMERIC(5,2)
       - name: paymentType
-        description:
+        description: Payment Type Code
+        data_type: INT64 
         data_tests:
           - not_null
       - name: tripType
-        description:
+        description: Trip Type Code
+        data_type: INT64 
         data_tests:
           - not_null

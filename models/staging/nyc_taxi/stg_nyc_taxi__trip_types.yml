@@ -12,3 +12,7 @@ models:
           - unique
       - name: description
         description: Description of the Trip Type.
+        data_type: STING(20)
+        data_tests:
+          - not_null
+          

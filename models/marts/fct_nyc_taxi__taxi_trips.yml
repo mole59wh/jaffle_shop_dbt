@@ -1,0 +1,66 @@
+version: 2
+
+models:
+  - name: fct_nyc_taxi__taxi_trips
+    description: Transformed Daily Taxi Trips - one record per trip.
+    columns:
+      - name: vendorName
+        description: Name of the Vendor.
+        data_type: STRING(30)
+      - name: pickupDatetime
+        description: Pickup Timestamp
+        data_type: TIMESTAMP
+      - name: dropoffDatetime
+        description: Dropoff Timestamp
+        data_type: TIMESTAMP
+      - name: StoreAndForwardFlag
+        description: STore & Forward Flag
+        data_type: BOOL
+      - name: rate
+        description: Rate Type
+        data_type: STRING(15)
+      - name: pickupZone
+        description: Pickup Zone
+        data_type: STRING(40)
+      - name: pickupBorough
+        description: Pickup Borough
+        data_type: STRING(40)
+      - name: dropoffZone
+        description: Dropoff Zone
+        data_type: STRING(40)
+      - name: dropoffBorough
+        description: Dropoff Borough
+        data_type: STRING(40)
+      - name: passengerCount
+        description: Passenger Count
+        data_type: INT64
+      - name: tripDistance
+        description: Trip Distance
+        data_type: NUMERIC(5,2)
+      - name: fareAmount
+        description: Trip Amount
+        data_type: NUMERIC(5,2)
+      - name: extra
+        description: Extra costs
+        data_type: NUMERIC(5,2)
+      - name: mtaTax
+        description: MTA Tax
+        data_type: NUMERIC(5,2)
+      - name: tipAmount
+        description: Tip Amount
+        data_type: NUMERIC(5,2)
+      - name: tollsAmount
+        description: Tolls Amount
+        data_type: NUMERIC(5,2)
+      - name: improvementSurcharge
+        description: Improved Surchage Amount
+        data_type: NUMERIC(5,2)
+      - name: totalAmount
+        description: Total Amount
+        data_type: NUMERIC(5,2)
+      - name: paymentType
+        description: Payment Type
+        data_type: STRING(15)
+      - name: tripType
+        description: Trip Type
+        data_type: STRING(20)
