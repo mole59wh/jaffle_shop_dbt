@@ -4,4 +4,6 @@ sources:
     description: Raw data from New York City Taxi
     tables:
       - name: payment_types
-        description: One record per Payment Type.
+        description: Payment Types - one record per Payment Type.
+      - name: rate_codes
+        description: Rate Codes - one record per Rate code 
