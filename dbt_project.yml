@@ -39,6 +39,7 @@ models:
   jaffle_shop_dbt:
     # Applies to all files under models/example/
     staging:
+      +schema: stg
       +materialized: view
     mart:
       +materialized: table
