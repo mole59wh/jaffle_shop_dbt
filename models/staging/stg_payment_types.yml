@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: stg_payment_types
+    description: List of Payment Types
+    columns:
+      - name: payment_type
+        description: Payment type code 
+        data_type: INT64 
+        data_tests:
+          - not_null
+          - unique
+      - name: description
+        description: Description of payment type
+  
