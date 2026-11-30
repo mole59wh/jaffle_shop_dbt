@@ -4,7 +4,7 @@ models:
   - name: stg_payment_types
     description: List of Payment Types
     columns:
-      - name: payment_types
+      - name: paymentType
         description: Payment type code 
         data_type: INT64 
         data_tests:

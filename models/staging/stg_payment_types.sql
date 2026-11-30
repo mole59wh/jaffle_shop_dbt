@@ -7,7 +7,7 @@ with source as (
 renamed as (
 
     select 
-           payment_code as paymentCode
+           payment_type as paymentType
            , description
       from source
 ),
@@ -18,6 +18,6 @@ transformed as (
             *
       from renamed
 
-),
+)
 
 select * from transformed

@@ -1,6 +1,6 @@
 sources:
   - name: nyc_taxi
-    schema: src # optional; defaults to source `name`
+    schema: '{{ env_var("DBT_NYC_TAXI_SRC") }}' # optional; defaults to source `name`
     description: Raw data from New York City Taxi
     tables:
       - name: payment_types
