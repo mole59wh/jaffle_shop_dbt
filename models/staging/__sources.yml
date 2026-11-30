@@ -9,4 +9,6 @@ sources:
         description: Rate Codes - one record per Rate code 
       - name: taxi_zones
         description: List of Nwe York City Zones - one record per Zone 
+      - name: vendors
+        description: Vendors - one record per Vendor
     
