@@ -12,5 +12,12 @@ models:
           - unique
       - name: name
         description: Name of the Vendor
+        data_type: STING(30)
+        data_tests:
+          - not_null
       - name: location
         description: Location of the Vendor
+        data_type: STING(30)
+        data_tests:
+          - not_null
+          

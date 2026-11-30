@@ -12,8 +12,12 @@ models:
           - unique
       - name: borough
         description: Name of the Borough
+        data_type: STING(40)
       - name: zone 
         description: Name of the location Zone 
+        data_type: STING(40)
       - name: serviceZone 
+        description: Name of the Service Zone.
+        data_type: STING(40)
       
   

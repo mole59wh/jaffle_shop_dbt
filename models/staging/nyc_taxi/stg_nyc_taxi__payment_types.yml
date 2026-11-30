@@ -12,4 +12,8 @@ models:
           - unique
       - name: description
         description: Description of payment type
+        data_type: STRING(15)
+        data_tests:
+          - not_null
+          
   
