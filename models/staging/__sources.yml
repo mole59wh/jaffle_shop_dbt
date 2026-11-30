@@ -13,3 +13,6 @@ sources:
         description: Vendors - one record per Vendor.
       - name: trip_types
         description: Trip Types - one record per Trip Type.
+      - name: taxi_trips
+        description: Daily Taxi Trips - one record per Trip.
+        

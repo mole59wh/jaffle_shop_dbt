@@ -1,0 +1,61 @@
+version: 2
+
+models:
+  - name: stg_nyc_taxi__taxi_trips
+    description: Daily Taxi Trips
+    columns:
+      - name: vendor_Id
+        description:
+        data_type: INT64
+        data_tests:
+          - not_null
+      - name: pickupDatetime
+        description:
+        data_tests:
+          - not_null        
+      - name: dropoffDatetime
+        description:
+        data_tests:
+          - not_null
+      - name: StoreAndForwardFlag
+        description:
+      - name: rateCode
+        description:
+      - name: pickupLocationId
+        description:
+        data_tests:
+          - not_null
+      - name: dropoffLocationId
+        description:
+        data_tests:
+          - not_null
+      - name: passengerCount
+        description:
+        data_tests:
+          - not_null
+      - name: tripDistance
+        description:
+        data_tests:
+          - not_null
+      - name: fareAmount
+        description:
+      - name: extra
+        description:
+      - name: mtaTax
+        description:
+      - name: tipAmount
+        description:
+      - name: tollsAmount
+        description:
+      - name: improvementSurcharge
+        description:
+      - name: totalAmount
+        description:
+      - name: paymentType
+        description:
+        data_tests:
+          - not_null
+      - name: tripType
+        description:
+        data_tests:
+          - not_null

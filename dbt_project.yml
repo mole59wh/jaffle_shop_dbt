@@ -41,3 +41,6 @@ models:
     staging:
       +schema: stg
       +materialized: view
+    marts:
+      +schema: mart
+      +materialized: table
