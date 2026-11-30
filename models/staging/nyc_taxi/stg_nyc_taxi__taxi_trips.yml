@@ -4,7 +4,7 @@ models:
   - name: stg_nyc_taxi__taxi_trips
     description: Daily Taxi Trips
     columns:
-      - name: vendor_Id
+      - name: vendorId
         description:
         data_type: INT64
         data_tests:

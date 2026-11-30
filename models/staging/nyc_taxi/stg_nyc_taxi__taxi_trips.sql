@@ -9,7 +9,7 @@ source as (
 renamed as (
 
     select
-        vendorid               as vendor_Id,
+        vendorid               as vendorId,
         lpep_pickup_datetime   as pickupDatetime,
         lpep_dropoff_datetime  as dropoffDatetime,
         store_and_fwd_flag     as StoreAndForwardFlag,
