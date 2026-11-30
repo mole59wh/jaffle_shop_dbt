@@ -3,6 +3,9 @@ version: 2
 models:
   - name: fct_nyc_taxi__taxi_trips
     description: Transformed Daily Taxi Trips - one record per trip.
+    config:
+      contract:
+        enforced: true
     columns:
       - name: vendorName
         description: Name of the Vendor.
